@@ -11,7 +11,7 @@ menu "Printer server"
 
     config FW_UPDATE_REPO
         string "GitHub repository for firmware updates (owner/name)"
-        default "ngojclee/esp32-usb-to-airprint"
+        default "xuandinh993/esp32-usb-to-airprint"
         help
             The settings page offers the latest release of this repository
             (its *-esp32s3-ota.bin file) when it is newer than the running
